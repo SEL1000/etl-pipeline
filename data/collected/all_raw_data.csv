@@ -1,0 +1,155 @@
+date,produit,quantite,prix_unitaire,client_id,categorie,moyen_paiement,statut_commande,commentaire,pays
+2024-01-01,Clavier,2,25,C001,Informatique,Carte,livrée,,France
+2024-01-01,Souris,,15,C002,Informatique,Especes,en cours,retard possible,France
+2024-01-02,Ecran,1,180,C003,Informatique,Carte,livrée,RAS,FR
+2024-01-03,Clavier,3,,C004,,Carte,annulée,prix manquant,France
+2024-01-03,Souris,5,15,,Accessoires,Paypal,livrée,,Belgique
+2024-01-04,Clavier,-1,25,C005,Informatique,Carte,livrée,quantité négative?,France
+2024-01-04,ecran,2,180,C006,Informatique,Virement,en cours,,France
+2024-01-05,Souris,1,14.5,C007,Accessoire,Carte,livrée,promo appliquée,France
+2024-01-06,Clavier,2,twenty,C008,Informatique,Carte,livrée,erreur prix,France
+2024/01/07,Ecran,1,180,C009,Informatique,Cheque,livrée,,France
+2024-01-08,,4,15,C010,Accessoires,Carte,en attente,produit manquant,France
+2024-01-09,Souris,3,,C011,Accessoires,,livrée,,France
+2024-01-10,Clavier,100,25,C012,Informatique,Carte,livrée,commande suspecte,France
+2024-01-11,Ecran,,180,C013,Informatique,Paypal,annulée,,France
+2024-01-12,Clavier,2,25,C014,Informatique,Carte,livrée,,France
+2024-01-13,Souris,0,15,C015,Accessoires,Carte,livrée,quantité zéro,France
+2024-01-14,Ecran,1,179,C016,Informatique,Virement,livrée,,France
+2024-01-15,Clavier,1,25,C017,Informatique,Carte,livrée,,France
+2024-01-16,Clavier,1,25,C017,Informatique,Carte,livrée,duplicate?,France
+2024-01-17,Souriss,2,15,C018,Accessoires,Carte,livrée,typo produit,France
+2024-01-18,Ecrann,1,180,C019,Informatique,Carte,en cours,,France
+2024-01-19,Souris,2,15,C020,Accessoires,Especes,livrée,,France
+2024-01-20,Ecran,1,180.00,C021,Informatique,Carte,livrée,,France
+2024-01-21,Clavier,,25,C022,Informatique,Carte,en attente,,France
+2024-01-22,Souris,3,15,C023,Accessoires,Paypal,livrée,,France
+2024-13-01,Ecran,1,180,C024,Informatique,Carte,livrée,date invalide,France
+01-25-2024,Souris,2,15,C025,Accessoires,Carte,livrée,format date US,France
+2024-01-26,Ecran,1,,C026,Informatique,Carte,livrée,prix manquant,France
+2024-01-27,Clavier,9999,25,C027,Informatique,Carte,en cours,outlier quantité,France
+2024-01-28,Souris,1,15,C028,Accessoires,Carte,livrée,,France
+2024-01-29,Ecran,-2,180,C029,Informatique,Carte,annulée,quantité invalide,France
+2024-01-30,Clavier,2,24,C030,Informatique,Carte,livrée,prix modifié,France
+2024-02-01,Souris,2,15,C031,Accessoires,Carte,livrée,,France
+2024-02-02,Ecran,1,180,C032,Informatique,,livrée,paiement manquant,France
+2024-02-03,Clavier,3,25,C033,Informatique,Carte,livrée,,France
+2024-02-04,Souris,5,15,C034,Accessoires,Paypal,livrée,,France
+2024-02-05,Ecran,1,181,C035,Informatique,Carte,livrée,prix inhabituel,France
+2024-02-06,Clavier,2,25,C036,Informatique,Carte,livrée,,France
+2024-02-07,Souris,,15,C037,Accessoires,Carte,en attente,quantité manquante,France
+2024-02-08,Ecran,1,180,C038,Informatique,Carte,livrée,,France
+2024-02-09,CLAVIER,2,25,C039,Informatique,Carte,livrée,case inconsistency,France
+2024-02-10,souris,3,15,C040,Accessoires,Carte,livrée,,France
+2024-02-11,ECRAN,1,180,C041,Informatique,Carte,livrée,,France
+2024-02-12,Clavier,NaN,25,C042,Informatique,Carte,annulée,valeur NaN,France
+2024-02-13,Souris,2,NULL,C043,Accessoires,Carte,livrée,prix NULL,France
+2024-02-14,Ecran,,NULL,C044,Informatique,Carte,en cours,valeurs NULL,France
+2024-03-01,Tablette,1,350,C050,Electronique,Carte,livrée,,France
+2024-03-02,Smartphone,2,699,C051,Electronique,Paypal,en cours,retard fournisseur,France
+2024-03-03,Casque,,50,C052,Audio,Virement,livrée,quantité manquante,France
+2024-03-04,Enceinte,3,,C053,Audio,Carte,livrée,prix absent,Belgique
+2024-03-05,Tablette,1,340,C054,Electronique,Cheque,livrée,,France
+2024-03-06,Smartphone,0,699,C055,Electronique,Carte,annulée,quantité zéro,France
+2024/03/07,Casque,2,49,C056,Audio,Especes,livrée,,France
+2024-03-08,Enceinte,5,75,C057,Audio,Paypal,livrée,promo appliquée,France
+2024-03-09,Tablette,1,NaN,C058,Electronique,Carte,livrée,prix NaN,France
+2024-03-10,Smartphone,2,699,C059,Electronique,Virement,en attente,,France
+2024-03-11,Casque,-1,50,C060,Audio,Carte,livrée,quantité négative,Belgique
+2024-03-12,Enceinte,2,75,C061,Audio,Carte,livrée,,France
+2024-03-13,Tablette,1,350,C062,Electronique,Carte,livrée,,France
+2024-03-14,Smartphone,3,700,C063,Electronique,Paypal,livrée,prix incorrect,France
+2024-03-15,Casque,2,50,C064,Audio,Carte,livrée,,France
+2024-03-16,Enceinte,,75,C065,Audio,Carte,livrée,quantité manquante,France
+2024-03-17,Tablette,1,349,C066,Electronique,Carte,livrée,prix arrondi,France
+2024-03-18,Smartphone,2,699,C067,Electronique,Especes,livrée,,France
+2024-03-19,Casque,3,50,C068,Audio,Carte,livrée,,France
+2024-03-20,Enceinte,1,75,C069,Audio,Cheque,en cours,retard livraison,France
+2024-03-21,Tablette,2,350,C070,Electronique,Virement,livrée,,France
+2024-03-22,Smartphone,,699,C071,Electronique,Carte,livrée,quantité manquante,Belgique
+2024-03-23,Casque,1,50,C072,Audio,Carte,livrée,,France
+2024-03-24,Enceinte,2,75,C073,Audio,Paypal,annulée,client annulé,France
+2024-03-25,Tablette,1,350,C074,Electronique,Carte,livrée,,France
+2024-03-26,Smartphone,1,699,C075,Electronique,Carte,livrée,,France
+2024-03-27,Casque,NaN,50,C076,Audio,Carte,livrée,quantité NaN,France
+2024-03-28,Enceinte,3,75,C077,Audio,Especes,livrée,,France
+2024-03-29,Tablette,1,350,C078,Electronique,Carte,livrée,,France
+2024-03-30,Smartphone,2,,C079,Electronique,Paypal,livrée,prix manquant,France
+2024-03-31,Casque,1,50,C080,Audio,Carte,livrée,,France
+2024-04-01,Enceinte,2,75,C081,Audio,Carte,livrée,,France
+2024-04-01,Laptop,1,1200,C101,Electronique,Carte,livrée,,Allemagne
+2024-04-02,Headphones,2,80,C102,Audio,Paypal,en cours,retard fournisseur,Italie
+2024-04-03,Keyboard,,40,C103,Informatique,Virement,livrée,quantité manquante,Espagne
+2024-04-04,Mouse,5,,C104,Informatique,Carte,livrée,prix absent,Portugal
+2024-04-05,Monitor,1,250,C105,Electronique,Cheque,livrée,,Pays-Bas
+2024-04-06,Laptop,0,1200,C106,Electronique,Carte,annulée,quantité zéro,Belgique
+2024/04/07,Headphones,3,79,C107,Audio,Especes,livrée,,Suisse
+2024-04-08,Keyboard,2,39,C108,Informatique,Paypal,livrée,promo appliquée,Autriche
+2024-04-09,Mouse,1,35,C109,Informatique,Carte,livrée,prix NaN,Irlande
+2024-04-10,Monitor,2,255,C110,Electronique,Virement,en attente,,Norvège
+2024-04-11,Laptop,-1,1200,C111,Electronique,Carte,livrée,quantité négative,Finlande
+2024-04-12,Headphones,4,80,C112,Audio,Carte,livrée,,Danemark
+2024-04-13,Keyboard,1,40,C113,Informatique,Carte,livrée,,Suède
+2024-04-14,Mouse,3,36,C114,Informatique,Paypal,livrée,prix incorrect,Italie
+2024-04-15,Monitor,2,250,C115,Electronique,Carte,livrée,,Allemagne
+2024-04-16,Laptop,,1200,C116,Electronique,Carte,livrée,quantité manquante,France
+2024-04-17,Headphones,2,80,C117,Audio,Especes,livrée,,Espagne
+2024-04-18,Keyboard,3,40,C118,Informatique,Carte,livrée,,Portugal
+2024-04-19,Mouse,1,35,C119,Informatique,Cheque,en cours,retard livraison,Pays-Bas
+2024-04-20,Monitor,1,250,C120,Electronique,Virement,livrée,,Belgique
+2024-04-21,Laptop,2,,C121,Electronique,Carte,en attente,prix manquant,Suisse
+2024-04-22,Headphones,1,80,C122,Audio,Carte,livrée,,Autriche
+2024-04-23,Keyboard,NaN,40,C123,Informatique,Paypal,livrée,quantité NaN,Irlande
+2024-04-24,Mouse,3,35,C124,Informatique,Carte,annulée,client annulé,Norvège
+2024-04-25,Monitor,1,250,C125,Electronique,Carte,livrée,,Finlande
+2024-04-26,Laptop,1,1200,C126,Electronique,Carte,livrée,,Danemark
+2024-04-27,Headphones,2,,C127,Audio,Paypal,livrée,prix manquant,Suède
+2024-04-28,Keyboard,2,39,C128,Informatique,Carte,livrée,,Italie
+2024-04-29,Mouse,1,35,C129,Informatique,Carte,livrée,,Allemagne
+2024-04-30,Monitor,2,255,C130,Electronique,Virement,livrée,,France
+2024-01-01,Clavier,2,25,C001,Informatique,Carte,livrée,,France
+2024-01-01,Souris,,15,C002,Informatique,Especes,en cours,retard possible,France
+2024-01-02,Ecran,1,180,C003,Informatique,Carte,livrée,RAS,FR
+2024-01-03,Clavier,3,,C004,,Carte,annulée,prix manquant,France
+2024-01-03,Souris,5,15,,Accessoires,Paypal,livrée,,Belgique
+2024-01-04,Clavier,-1,25,C005,Informatique,Carte,livrée,quantité négative?,France
+2024-01-04,ecran,2,180,C006,Informatique,Virement,en cours,,France
+2024-01-05,Souris,1,14.5,C007,Accessoire,Carte,livrée,promo appliquée,France
+2024-01-06,Clavier,2,twenty,C008,Informatique,Carte,livrée,erreur prix,France
+2024/01/07,Ecran,1,180,C009,Informatique,Cheque,livrée,,France
+2024-01-08,,4,15,C010,Accessoires,Carte,en attente,produit manquant,France
+2024-01-09,Souris,3,,C011,Accessoires,,livrée,,France
+2024-01-10,Clavier,100,25,C012,Informatique,Carte,livrée,commande suspecte,France
+2024-01-11,Ecran,,180,C013,Informatique,Paypal,annulée,,France
+2024-01-12,Clavier,2,25,C014,Informatique,Carte,livrée,,France
+2024-01-13,Souris,0,15,C015,Accessoires,Carte,livrée,quantité zéro,France
+2024-01-14,Ecran,1,179,C016,Informatique,Virement,livrée,,France
+2024-01-15,Clavier,1,25,C017,Informatique,Carte,livrée,,France
+2024-01-16,Clavier,1,25,C017,Informatique,Carte,livrée,duplicate?,France
+2024-01-17,Souriss,2,15,C018,Accessoires,Carte,livrée,typo produit,France
+2024-01-18,Ecrann,1,180,C019,Informatique,Carte,en cours,,France
+2024-01-19,Souris,2,15,C020,Accessoires,Especes,livrée,,France
+2024-01-20,Ecran,1,180.0,C021,Informatique,Carte,livrée,,France
+2024-01-21,Clavier,,25,C022,Informatique,Carte,en attente,,France
+2024-01-22,Souris,3,15,C023,Accessoires,Paypal,livrée,,France
+2024-13-01,Ecran,1,180,C024,Informatique,Carte,livrée,date invalide,France
+01-25-2024,Souris,2,15,C025,Accessoires,Carte,livrée,format date US,France
+2024-01-26,Ecran,1,,C026,Informatique,Carte,livrée,prix manquant,France
+2024-01-27,Clavier,9999,25,C027,Informatique,Carte,en cours,outlier quantité,France
+2024-01-28,Souris,1,15,C028,Accessoires,Carte,livrée,,France
+2024-01-29,Ecran,-2,180,C029,Informatique,Carte,annulée,quantité invalide,France
+2024-01-30,Clavier,2,24,C030,Informatique,Carte,livrée,prix modifié,France
+2024-02-01,Souris,2,15,C031,Accessoires,Carte,livrée,,France
+2024-02-02,Ecran,1,180,C032,Informatique,,livrée,paiement manquant,France
+2024-02-03,Clavier,3,25,C033,Informatique,Carte,livrée,,France
+2024-02-04,Souris,5,15,C034,Accessoires,Paypal,livrée,,France
+2024-02-05,Ecran,1,181,C035,Informatique,Carte,livrée,prix inhabituel,France
+2024-02-06,Clavier,2,25,C036,Informatique,Carte,livrée,,France
+2024-02-07,Souris,,15,C037,Accessoires,Carte,en attente,quantité manquante,France
+2024-02-08,Ecran,1,180,C038,Informatique,Carte,livrée,,France
+2024-02-09,CLAVIER,2,25,C039,Informatique,Carte,livrée,case inconsistency,France
+2024-02-10,souris,3,15,C040,Accessoires,Carte,livrée,,France
+2024-02-11,ECRAN,1,180,C041,Informatique,Carte,livrée,,France
+2024-02-12,Clavier,,25,C042,Informatique,Carte,annulée,valeur NaN,France
+2024-02-13,Souris,2,,C043,Accessoires,Carte,livrée,prix NULL,France
+2024-02-14,Ecran,,,C044,Informatique,Carte,en cours,valeurs NULL,France

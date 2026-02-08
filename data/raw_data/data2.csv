@@ -1,0 +1,33 @@
+date,produit,quantite,prix_unitaire,client_id,categorie,moyen_paiement,statut_commande,commentaire,pays
+2024-03-01,Tablette,1,350,C050,Electronique,Carte,livrée,,France
+2024-03-02,Smartphone,2,699,C051,Electronique,Paypal,en cours,retard fournisseur,France
+2024-03-03,Casque,,50,C052,Audio,Virement,livrée,quantité manquante,France
+2024-03-04,Enceinte,3,,C053,Audio,Carte,livrée,prix absent,Belgique
+2024-03-05,Tablette,1,340,C054,Electronique,Cheque,livrée,,France
+2024-03-06,Smartphone,0,699,C055,Electronique,Carte,annulée,quantité zéro,France
+2024/03/07,Casque,2,49,C056,Audio,Especes,livrée,,France
+2024-03-08,Enceinte,5,75,C057,Audio,Paypal,livrée,promo appliquée,France
+2024-03-09,Tablette,1,NaN,C058,Electronique,Carte,livrée,prix NaN,France
+2024-03-10,Smartphone,2,699,C059,Electronique,Virement,en attente,,France
+2024-03-11,Casque,-1,50,C060,Audio,Carte,livrée,quantité négative,Belgique
+2024-03-12,Enceinte,2,75,C061,Audio,Carte,livrée,,France
+2024-03-13,Tablette,1,350,C062,Electronique,Carte,livrée,,France
+2024-03-14,Smartphone,3,700,C063,Electronique,Paypal,livrée,prix incorrect,France
+2024-03-15,Casque,2,50,C064,Audio,Carte,livrée,,France
+2024-03-16,Enceinte,,75,C065,Audio,Carte,livrée,quantité manquante,France
+2024-03-17,Tablette,1,349,C066,Electronique,Carte,livrée,prix arrondi,France
+2024-03-18,Smartphone,2,699,C067,Electronique,Especes,livrée,,France
+2024-03-19,Casque,3,50,C068,Audio,Carte,livrée,,France
+2024-03-20,Enceinte,1,75,C069,Audio,Cheque,en cours,retard livraison,France
+2024-03-21,Tablette,2,350,C070,Electronique,Virement,livrée,,France
+2024-03-22,Smartphone,,699,C071,Electronique,Carte,livrée,quantité manquante,Belgique
+2024-03-23,Casque,1,50,C072,Audio,Carte,livrée,,France
+2024-03-24,Enceinte,2,75,C073,Audio,Paypal,annulée,client annulé,France
+2024-03-25,Tablette,1,350,C074,Electronique,Carte,livrée,,France
+2024-03-26,Smartphone,1,699,C075,Electronique,Carte,livrée,,France
+2024-03-27,Casque,NaN,50,C076,Audio,Carte,livrée,quantité NaN,France
+2024-03-28,Enceinte,3,75,C077,Audio,Especes,livrée,,France
+2024-03-29,Tablette,1,350,C078,Electronique,Carte,livrée,,France
+2024-03-30,Smartphone,2,,C079,Electronique,Paypal,livrée,prix manquant,France
+2024-03-31,Casque,1,50,C080,Audio,Carte,livrée,,France
+2024-04-01,Enceinte,2,75,C081,Audio,Carte,livrée,,France

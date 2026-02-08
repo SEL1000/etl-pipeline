@@ -1,0 +1,5 @@
+{
+  "source": "data/raw_data",
+  "destination": "data/cleaned_data",
+  "collection": "data/collected"
+}

@@ -1,0 +1,31 @@
+date,produit,quantite,prix_unitaire,client_id,categorie,moyen_paiement,statut_commande,commentaire,pays
+2024-04-01,Laptop,1,1200,C101,Electronique,Carte,livrée,,Allemagne
+2024-04-02,Headphones,2,80,C102,Audio,Paypal,en cours,retard fournisseur,Italie
+2024-04-03,Keyboard,,40,C103,Informatique,Virement,livrée,quantité manquante,Espagne
+2024-04-04,Mouse,5,,C104,Informatique,Carte,livrée,prix absent,Portugal
+2024-04-05,Monitor,1,250,C105,Electronique,Cheque,livrée,,Pays-Bas
+2024-04-06,Laptop,0,1200,C106,Electronique,Carte,annulée,quantité zéro,Belgique
+2024/04/07,Headphones,3,79,C107,Audio,Especes,livrée,,Suisse
+2024-04-08,Keyboard,2,39,C108,Informatique,Paypal,livrée,promo appliquée,Autriche
+2024-04-09,Mouse,1,35,C109,Informatique,Carte,livrée,prix NaN,Irlande
+2024-04-10,Monitor,2,255,C110,Electronique,Virement,en attente,,Norvège
+2024-04-11,Laptop,-1,1200,C111,Electronique,Carte,livrée,quantité négative,Finlande
+2024-04-12,Headphones,4,80,C112,Audio,Carte,livrée,,Danemark
+2024-04-13,Keyboard,1,40,C113,Informatique,Carte,livrée,,Suède
+2024-04-14,Mouse,3,36,C114,Informatique,Paypal,livrée,prix incorrect,Italie
+2024-04-15,Monitor,2,250,C115,Electronique,Carte,livrée,,Allemagne
+2024-04-16,Laptop,,1200,C116,Electronique,Carte,livrée,quantité manquante,France
+2024-04-17,Headphones,2,80,C117,Audio,Especes,livrée,,Espagne
+2024-04-18,Keyboard,3,40,C118,Informatique,Carte,livrée,,Portugal
+2024-04-19,Mouse,1,35,C119,Informatique,Cheque,en cours,retard livraison,Pays-Bas
+2024-04-20,Monitor,1,250,C120,Electronique,Virement,livrée,,Belgique
+2024-04-21,Laptop,2,,C121,Electronique,Carte,en attente,prix manquant,Suisse
+2024-04-22,Headphones,1,80,C122,Audio,Carte,livrée,,Autriche
+2024-04-23,Keyboard,NaN,40,C123,Informatique,Paypal,livrée,quantité NaN,Irlande
+2024-04-24,Mouse,3,35,C124,Informatique,Carte,annulée,client annulé,Norvège
+2024-04-25,Monitor,1,250,C125,Electronique,Carte,livrée,,Finlande
+2024-04-26,Laptop,1,1200,C126,Electronique,Carte,livrée,,Danemark
+2024-04-27,Headphones,2,,C127,Audio,Paypal,livrée,prix manquant,Suède
+2024-04-28,Keyboard,2,39,C128,Informatique,Carte,livrée,,Italie
+2024-04-29,Mouse,1,35,C129,Informatique,Carte,livrée,,Allemagne
+2024-04-30,Monitor,2,255,C130,Electronique,Virement,livrée,,France

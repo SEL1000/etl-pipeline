@@ -1,0 +1,47 @@
+date,produit,quantite,prix_unitaire,client_id,categorie,moyen_paiement,statut_commande,commentaire,pays
+2024-01-01,Clavier,2,25,C001,Informatique,Carte,livrée,,France
+2024-01-01,Souris,,15,C002,Informatique,Especes,en cours,retard possible,France
+2024-01-02,Ecran,1,180,C003,Informatique,Carte,livrée,RAS,FR
+2024-01-03,Clavier,3,,C004,,Carte,annulée,prix manquant,France
+2024-01-03,Souris,5,15,,Accessoires,Paypal,livrée,,Belgique
+2024-01-04,Clavier,-1,25,C005,Informatique,Carte,livrée,quantité négative?,France
+2024-01-04,ecran,2,180,C006,Informatique,Virement,en cours,,France
+2024-01-05,Souris,1,14.5,C007,Accessoire,Carte,livrée,promo appliquée,France
+2024-01-06,Clavier,2,twenty,C008,Informatique,Carte,livrée,erreur prix,France
+2024/01/07,Ecran,1,180,C009,Informatique,Cheque,livrée,,France
+2024-01-08,,4,15,C010,Accessoires,Carte,en attente,produit manquant,France
+2024-01-09,Souris,3,,C011,Accessoires,,livrée,,France
+2024-01-10,Clavier,100,25,C012,Informatique,Carte,livrée,commande suspecte,France
+2024-01-11,Ecran,,180,C013,Informatique,Paypal,annulée,,France
+2024-01-12,Clavier,2,25,C014,Informatique,Carte,livrée,,France
+2024-01-13,Souris,0,15,C015,Accessoires,Carte,livrée,quantité zéro,France
+2024-01-14,Ecran,1,179,C016,Informatique,Virement,livrée,,France
+2024-01-15,Clavier,1,25,C017,Informatique,Carte,livrée,,France
+2024-01-16,Clavier,1,25,C017,Informatique,Carte,livrée,duplicate?,France
+2024-01-17,Souriss,2,15,C018,Accessoires,Carte,livrée,typo produit,France
+2024-01-18,Ecrann,1,180,C019,Informatique,Carte,en cours,,France
+2024-01-19,Souris,2,15,C020,Accessoires,Especes,livrée,,France
+2024-01-20,Ecran,1,180.00,C021,Informatique,Carte,livrée,,France
+2024-01-21,Clavier,,25,C022,Informatique,Carte,en attente,,France
+2024-01-22,Souris,3,15,C023,Accessoires,Paypal,livrée,,France
+2024-13-01,Ecran,1,180,C024,Informatique,Carte,livrée,date invalide,France
+01-25-2024,Souris,2,15,C025,Accessoires,Carte,livrée,format date US,France
+2024-01-26,Ecran,1,,C026,Informatique,Carte,livrée,prix manquant,France
+2024-01-27,Clavier,9999,25,C027,Informatique,Carte,en cours,outlier quantité,France
+2024-01-28,Souris,1,15,C028,Accessoires,Carte,livrée,,France
+2024-01-29,Ecran,-2,180,C029,Informatique,Carte,annulée,quantité invalide,France
+2024-01-30,Clavier,2,24,C030,Informatique,Carte,livrée,prix modifié,France
+2024-02-01,Souris,2,15,C031,Accessoires,Carte,livrée,,France
+2024-02-02,Ecran,1,180,C032,Informatique,,livrée,paiement manquant,France
+2024-02-03,Clavier,3,25,C033,Informatique,Carte,livrée,,France
+2024-02-04,Souris,5,15,C034,Accessoires,Paypal,livrée,,France
+2024-02-05,Ecran,1,181,C035,Informatique,Carte,livrée,prix inhabituel,France
+2024-02-06,Clavier,2,25,C036,Informatique,Carte,livrée,,France
+2024-02-07,Souris,,15,C037,Accessoires,Carte,en attente,quantité manquante,France
+2024-02-08,Ecran,1,180,C038,Informatique,Carte,livrée,,France
+2024-02-09,CLAVIER,2,25,C039,Informatique,Carte,livrée,case inconsistency,France
+2024-02-10,souris,3,15,C040,Accessoires,Carte,livrée,,France
+2024-02-11,ECRAN,1,180,C041,Informatique,Carte,livrée,,France
+2024-02-12,Clavier,NaN,25,C042,Informatique,Carte,annulée,valeur NaN,France
+2024-02-13,Souris,2,NULL,C043,Accessoires,Carte,livrée,prix NULL,France
+2024-02-14,Ecran,,NULL,C044,Informatique,Carte,en cours,valeurs NULL,France
